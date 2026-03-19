@@ -1,0 +1,3 @@
+1ccb412816c8 alpine nave-datos
+b5de12c46583 nginx nave-comunicaciones
+fbff56850faf mariadb:latest some-mariadb
